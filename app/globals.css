@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1D68D8;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #0A4DA2;
+  --color-on-primary-container: #E8F0FF;
+  --color-secondary: #ADC6FF;
+  --color-on-secondary: #002E69;
+  --color-secondary-container: #16366E;
+  --color-on-secondary-container: #D8E2FF;
+  --color-royal-blue: #0A4DA2;
+  --color-on-royal-blue: #FFFFFF;
+  --color-royal-bright: #2563EB;
+  --color-on-royal-bright: #FFFFFF;
+  --color-whatsapp: #25D366;
+  --color-on-whatsapp: #04210F;
+  --color-success: #22C55E;
+  --color-on-success: #04210F;
+  --color-error: #FF897D;
+  --color-on-error: #690005;
+  --color-background: #061530;
+  --color-on-background: #F1F5FF;
+  --color-surface: #061530;
+  --color-surface-container-lowest: #040E22;
+  --color-surface-container-low: #0B2044;
+  --color-surface-container: #0F2956;
+  --color-surface-container-high: #16366E;
+  --color-surface-container-highest: #1E458A;
+  --color-on-surface: #F1F5FF;
+  --color-on-surface-variant: #B8CBEB;
+  --color-outline: #5B7BB2;
+  --color-outline-variant: #1E458A;
+  --color-badge-light: #FFFFFF;
+  --color-on-badge-light: #061530;
+
+  --font-display: var(--font-afacad-flux), sans-serif;
+  --font-headline: var(--font-afacad-flux), sans-serif;
+  --font-title: var(--font-radio-canada-big), sans-serif;
+  --font-body: var(--font-radio-canada-big), sans-serif;
+  --font-label: var(--font-radio-canada-big), sans-serif;
+  --font-mono: var(--font-red-hat-mono), monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+}

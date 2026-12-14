@@ -1,0 +1,360 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MSS Info — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="896fc06369f8ed9c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1D68D8',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0A4DA2',
+        'on-primary-container': '#E8F0FF',
+        'secondary': '#ADC6FF',
+        'on-secondary': '#002E69',
+        'secondary-container': '#16366E',
+        'on-secondary-container': '#D8E2FF',
+        'royal-blue': '#0A4DA2',
+        'on-royal-blue': '#FFFFFF',
+        'royal-bright': '#2563EB',
+        'on-royal-bright': '#FFFFFF',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#04210F',
+        'success': '#22C55E',
+        'on-success': '#04210F',
+        'error': '#FF897D',
+        'on-error': '#690005',
+        'background': '#061530',
+        'on-background': '#F1F5FF',
+        'surface': '#061530',
+        'surface-container-lowest': '#040E22',
+        'surface-container-low': '#0B2044',
+        'surface-container': '#0F2956',
+        'surface-container-high': '#16366E',
+        'surface-container-highest': '#1E458A',
+        'on-surface': '#F1F5FF',
+        'on-surface-variant': '#B8CBEB',
+        'outline': '#5B7BB2',
+        'outline-variant': '#1E458A',
+        'badge-light': '#FFFFFF',
+        'on-badge-light': '#061530',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400..700&amp;family=Radio+Canada+Big:wght@400..700&amp;family=Red+Hat+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+        <a href="#inicio" class="flex items-center shrink-0" aria-label="MSS Info Página Inicial">
+          <div class="bg-badge-light rounded px-2.5 py-1 flex items-center justify-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBNKs50c4M02cvZBHOFT1p64EpChoxm3x3VkEmqL01GaCvKkEkDbKBMjXw7mdNPfmfgzOghdoKCaiX62o63nSbbPkOOwvhUmnuixpV8YlON_eoZMapp9FRAmiO6KgWWSJNtpR20deUSuQzziLxtp_lkxIcaaw0flW1xWuMp-VYtFkeF89Hm5n4MJFo9xEczIZ21i4q54D9cmO6R_SSvwZlSeGiJs6heqT4IzF5G6coUL7c7IQzMbh-Mug" alt="MSS Info" class="h-8 w-auto object-contain" data-stitch-original-src="f5ff7c2f61899844===../../uploads/logo-corporativo-moderno-mss-info-em-azu-3d3f57.png">
+          </div>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#suporte" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs bg-whatsapp text-on-whatsapp hover:opacity-90 px-3 py-2 rounded font-label transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">WhatsApp</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menu" onclick="toggleMobileMenu()" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Collapsible Mobile Menu -->
+      <nav id="mobile-menu" hidden aria-label="Menu mobile" class="px-gutter-md pb-gutter-md pt-gutter-xs border-t border-outline-variant flex flex-col gap-gutter-sm bg-surface-container-lowest">
+        <a href="#atendimento" onclick="toggleMobileMenu()" class="py-2 font-label text-label-lg text-on-surface">Empresas e Residências</a>
+        <a href="#solucoes" onclick="toggleMobileMenu()" class="py-2 font-label text-label-lg text-on-surface">Soluções de TI</a>
+        <a href="#suporte" onclick="toggleMobileMenu()" class="py-2 font-label text-label-lg text-secondary">Suporte Técnico</a>
+      </nav>
+    </header>
+
+    <main id="inicio" class="flex-1">
+
+      <!-- Mobile Hero -->
+      <section class="bg-gradient-to-b from-royal-blue via-surface-container-low to-surface border-b border-outline-variant px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- COMPONENT: badge-status -->
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs bg-surface-container-high border border-outline-variant text-secondary px-3 py-1 rounded-full self-start">
+          <span class="w-2 h-2 rounded-full bg-whatsapp" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Técnicos Online Agora</span>
+        </span>
+
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Suporte técnico e soluções de TI para sua empresa e sua casa</h1>
+
+        <!-- COMPONENT: typography-body -->
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Manutenção de computadores, redes Wi-Fi, servidores e suporte remoto ou presencial sem complicação.</p>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#suporte" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-whatsapp text-on-whatsapp hover:opacity-90 px-gutter-lg py-3.5 rounded font-label transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Chamar Suporte no WhatsApp</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary -->
+          <a href="#solucoes" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface-container border border-outline-variant text-on-surface px-gutter-lg py-3 rounded font-label">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Ver Soluções de TI</span>
+          </a>
+        </div>
+
+        <div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjqTRaCrYQS1SFQI9ituOMx2S2bhhMA1kq83DvkYLGvHxPJY1OwlOzF6iUEMN5UCwHoaaxOu25EMtO5UMqMXTmEKsXqVFTigWWgMYGZ6fHVAOXElXp_ycIUUcZQpdcosy6llQ7Y_zRbHTOs82y2aAmSU4WRRJPm9BLRJppY6epTWSjIWbXTFKNmLAleeImNCZGHpQaVcAWl7dOwzaR0IH_9wM4hx-bll-ls9_zwUFTzYKRHqA_G1hh9c4yxQZuO8WR" alt="Infraestrutura de tecnologia MSS Info" class="w-full h-44 object-cover" data-stitch-original-src="366323403cfe2e84===../../images/hero_tech_infrastructure.jpg">
+        </div>
+      </section>
+
+      <!-- Mobile Audience Cards -->
+      <section id="atendimento" class="bg-surface-container-low border-b border-outline-variant px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface text-balance">Atendimento sob medida</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Soluções dedicadas para negócios e uso pessoal.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+            <header class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-royal-blue text-on-royal-blue flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined">domain</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Empresas (B2B)</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Help Desk, Redes e Cloud</span>
+              </div>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Gestão de servidores, backup em nuvem, segurança de rede e suporte rápido para sua equipe.
+            </p>
+            <a href="#suporte" onclick="selectMobileProfile(&#39;empresa&#39;)" class="inline-flex items-center justify-center bg-primary text-on-primary px-gutter-md py-2.5 rounded font-label">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Atendimento Empresarial</span>
+            </a>
+          </article>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+            <header class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-royal-blue text-on-royal-blue flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined">home_work</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Residencial e Home Office</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Computadores e Wi-Fi</span>
+              </div>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Formatação, upgrade de SSD, remoção de vírus e configuração de Wi-Fi residencial.
+            </p>
+            <a href="#suporte" onclick="selectMobileProfile(&#39;residencial&#39;)" class="inline-flex items-center justify-center bg-primary text-on-primary px-gutter-md py-2.5 rounded font-label">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Suporte Residencial</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile IT Solutions -->
+      <section id="solucoes" class="bg-surface border-b border-outline-variant px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Soluções de TI</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Infraestrutura e manutenção com padrão profissional.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded bg-royal-blue text-on-royal-blue flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined">support_agent</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Help Desk e Suporte Técnico</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Atendimento remoto imediato ou visita técnica no local.</p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded bg-royal-blue text-on-royal-blue flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined">router</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Redes, Wi-Fi e Conectividade</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Sinal estável, cabeamento estruturado e firewall.</p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded bg-royal-blue text-on-royal-blue flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined">cloud_done</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cloud, Backup e Segurança</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Cópias de segurança automáticas e proteção contra invasões.</p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded bg-royal-blue text-on-royal-blue flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined">memory</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Manutenção e Upgrades</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">SSD, memória RAM e limpeza preventiva de equipamentos.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile Support CTA -->
+      <section id="suporte" class="bg-gradient-to-b from-royal-blue to-surface-container-lowest px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="rounded-lg overflow-hidden border border-outline">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBORH62-834CSfrZpiLLf1JBFTVsyjbWSHKqsTr5ueRtzZUMiyGccb4b1aRAj1LYNiUxagiXZ-hvcB8SP-0UBNNCvcCYz9LUTZJ0PNFLQ5x3GWpCUfkMq8VeRby4tq8nUKWv65HNhG4Iu30vaRZTr4B6khrzCgMJX70WcaivTmmTNELMS8NiVuz6pEAC2A_qIIgf6a-0kOaOIxxLadBNUdezAWie7AuvyJx6V__gVVcOiwUUZzN-JJKP5BkyQ" alt="Especialista de suporte MSS Info" class="w-full h-44 object-cover" data-stitch-original-src="883a67c1b64d52d9===../../images/support_specialist.jpg">
+        </div>
+
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Canal Direto de Suporte</span>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Fale com um técnico agora</h2>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" id="m-tab-empresa" onclick="selectMobileProfile(&#39;empresa&#39;)" class="py-2 px-3 rounded font-label text-label-sm bg-primary text-on-primary">Empresa (B2B)</button>
+            <button type="button" id="m-tab-residencial" onclick="selectMobileProfile(&#39;residencial&#39;)" class="py-2 px-3 rounded font-label text-label-sm bg-surface-container text-on-surface-variant border border-outline-variant">Residencial</button>
+          </div>
+
+          <select id="m-assunto-suporte" aria-label="Assunto do suporte" class="w-full bg-surface-container border border-outline-variant rounded px-3 py-2.5 text-on-surface font-body text-body-md">
+            <option value="Suporte técnico imediato">Suporte técnico imediato</option>
+            <option value="Rede Wi-Fi ou internet">Rede Wi-Fi ou internet</option>
+            <option value="Contrato de TI empresarial">Contrato de TI empresarial</option>
+            <option value="Backup e segurança">Backup e segurança</option>
+          </select>
+
+          <a id="m-whatsapp-cta" href="https://wa.me/5511999999999?text=Ol%C3%A1%20MSS%20Info!%20Preciso%20de%20suporte." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-whatsapp text-on-whatsapp hover:opacity-90 px-gutter-lg py-3.5 rounded font-label">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Iniciar no WhatsApp</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant px-gutter-md py-gutter-lg flex flex-col items-start gap-gutter-md">
+      <div class="bg-badge-light rounded px-2.5 py-1 flex items-center justify-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBNKs50c4M02cvZBHOFT1p64EpChoxm3x3VkEmqL01GaCvKkEkDbKBMjXw7mdNPfmfgzOghdoKCaiX62o63nSbbPkOOwvhUmnuixpV8YlON_eoZMapp9FRAmiO6KgWWSJNtpR20deUSuQzziLxtp_lkxIcaaw0flW1xWuMp-VYtFkeF89Hm5n4MJFo9xEczIZ21i4q54D9cmO6R_SSvwZlSeGiJs6heqT4IzF5G6coUL7c7IQzMbh-Mug" alt="MSS Info" class="h-7 w-auto object-contain" data-stitch-original-src="f5ff7c2f61899844===../../uploads/logo-corporativo-moderno-mss-info-em-azu-3d3f57.png">
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+        MSS Info — Tecnologia, Suporte e Soluções para empresas e residências.
+      </p>
+      <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary tabular-nums">Seg–Sáb • 08h às 20h</span>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu) menu.hidden = !menu.hidden;
+    }
+
+    let mobileProfile = 'empresa';
+    function updateMobileWhatsApp() {
+      const sel = document.getElementById('m-assunto-suporte');
+      const cta = document.getElementById('m-whatsapp-cta');
+      if (!sel || !cta) return;
+      const label = mobileProfile === 'empresa' ? 'Empresa (B2B)' : 'Residencial';
+      cta.href = `https://wa.me/5511999999999?text=${encodeURIComponent(`Olá MSS Info! Preciso de suporte (${label}): ${sel.value}.`)}`;
+    }
+
+    function selectMobileProfile(profile) {
+      mobileProfile = profile;
+      const emp = document.getElementById('m-tab-empresa');
+      const res = document.getElementById('m-tab-residencial');
+      if (emp && res) {
+        if (profile === 'empresa') {
+          emp.className = 'py-2 px-3 rounded font-label text-label-sm bg-primary text-on-primary';
+          res.className = 'py-2 px-3 rounded font-label text-label-sm bg-surface-container text-on-surface-variant border border-outline-variant';
+        } else {
+          res.className = 'py-2 px-3 rounded font-label text-label-sm bg-primary text-on-primary';
+          emp.className = 'py-2 px-3 rounded font-label text-label-sm bg-surface-container text-on-surface-variant border border-outline-variant';
+        }
+      }
+      updateMobileWhatsApp();
+    }
+
+    document.getElementById('m-assunto-suporte')?.addEventListener('change', updateMobileWhatsApp);
+  </script>
+
+
+</body></html>
